@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Dados locais
+data/entrada/
+data/saida/
+*.sqlite
+*.sqlite3
+*.db
+
+# Arquivos temporários
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+.vs/
